@@ -1,0 +1,12 @@
+[package]
+name = "toolver"
+version = "0.1.0"
+edition = "2024"
+description = "A terminal-based menu for inspecting and managing installed developer tool versions"
+
+[dependencies]
+ratatui = { version = "0.30", features = ["crossterm_0_29"] }
+crossterm = "0.29"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "1.2"
